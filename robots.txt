@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /status.html
+Disallow: /thank-you.html
+
+Sitemap: https://digipresence.digipresence.workers.dev/sitemap.xml
