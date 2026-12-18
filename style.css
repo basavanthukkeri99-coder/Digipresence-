@@ -91,7 +91,7 @@ section{padding:5rem 0}
 form.panel{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:2rem}
 .field{margin-bottom:1.05rem}
 label{display:block;font-size:.86rem;font-weight:600;margin-bottom:.35rem}
-input,select,textarea{width:100%;padding:.8rem .95rem;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+input,select,textarea{width:100%;padding:.8rem .95rem;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:16px;background:#fff;color:var(--ink);position:relative;z-index:1;touch-action:manipulation}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--pink-soft);border-color:var(--pink)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
 .checks{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:.2rem}
@@ -187,3 +187,10 @@ footer img{height:38px;border-radius:8px;background:#fff;padding:4px}
 .wa-float:hover{transform:translateY(-2px) scale(1.03)}
 .wa-float svg{width:30px;height:30px;fill:#fff}
 @media(max-width:620px){.wa-float{width:52px;height:52px;right:14px;bottom:14px}}
+
+/* ---------- request form success ---------- */
+.form-success{text-align:center;padding:1.2rem .4rem}
+.form-success .tick{width:64px;height:64px;border-radius:50%;background:#DFF3E4;color:#1E7B34;
+  display:grid;place-items:center;font-size:2rem;font-weight:700;margin:0 auto}
+.btn-wa{background:#25D366;color:#fff;border:0}
+.btn-wa:hover{filter:brightness(.96)}

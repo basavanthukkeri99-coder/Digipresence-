@@ -40,9 +40,7 @@
 
 <section style="padding-top:0">
   <div class="wrap form-grid">
-    <form class="panel" name="service-request" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
-      <input type="hidden" name="form-name" value="service-request">
-      <p hidden><label>Don't fill this: <input name="bot-field"></label></p>
+    <form class="panel" id="serviceForm" name="service-request" novalidate>
 
       <div class="two">
         <div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Your name"></div>
@@ -84,6 +82,15 @@
       <button class="btn btn-orange" type="submit" style="width:100%">Send request</button>
       <p class="note" style="margin-top:.8rem">No advance payment. No obligation — we quote first, you decide after.</p>
       <div class="alert">If this does not send, WhatsApp us on <a href="https://wa.me/917483439261?text=Namaskara%2C%20nanna%20angadige%20service%20beku">74834 39261</a>.</div>
+
+    <div class="form-success" id="formSuccess" hidden>
+      <div class="tick">✓</div>
+      <h2 style="margin:.6rem 0 .4rem">Request ready, [name]</h2>
+      <p style="color:var(--muted);margin:0 0 1rem">Tap the green button to send it on WhatsApp. It opens with your details already written — you only press send.</p>
+      <a class="btn btn-wa" id="waSend" href="#" target="_blank" rel="noopener" style="width:100%;justify-content:center">Send on WhatsApp</a>
+      <a class="btn btn-ghost" id="mailSend" href="#" style="width:100%;justify-content:center;margin-top:.6rem">Send by email instead</a>
+      <p class="note" style="margin-top:1rem">We reply between 6 and 8 PM. No advance payment.</p>
+    </div>
     </form>
 
     <aside class="side-card">
